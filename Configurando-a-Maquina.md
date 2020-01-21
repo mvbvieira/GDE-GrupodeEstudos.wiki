@@ -44,3 +44,8 @@ Reinicie o ubuntu
 Apõs iniciar instale o Ruby:
 
 `rvm install ruby`
+
+
+**Instalando o Postgres**
+
+`sudo apt-get install postgresql postgresql-contrib`
