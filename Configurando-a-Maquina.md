@@ -1,6 +1,6 @@
-**Ubuntu 18.04**
+# **Ubuntu 18.04**
 
-1. Atualizando o Ubuntu
+## 1. Atualizando o Ubuntu
 
 Primeiro vamos rodar os comandos para atualizar as dependências do sistema operacional(SO)
 
